@@ -6,7 +6,7 @@ Install **Django 1.10** using **pip** `pip install django==1.10`.
 
 Download **MySQL 5.6.32** and install on server.
 
-Install **mysqlclient 3.3.9** using **pip** `pip install mysqlclient`.
+Install **mysqlclient 1.3.9** using **pip** `pip install mysqlclient`.
 
 ## 2. Get application
 
