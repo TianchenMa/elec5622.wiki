@@ -22,3 +22,7 @@
 * Add items to shopping cart
 * Clean shopping cart
 * Buy shopping cart items
+
+## 5. Admin
+
+* Manage all Users, Pets, Commodities
