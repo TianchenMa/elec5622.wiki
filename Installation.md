@@ -1,6 +1,4 @@
-## Install Petmon Go
-
-### 1. Install dependencies
+## 1. Install dependencies
 
 Install **Python 3.5** and **pip**.
 
@@ -10,15 +8,15 @@ Download **MySQL 5.6.32** and install on server.
 
 Install **mysqlclient 3.3.9** using **pip** `pip install mysqlclient`.
 
-### 2. Get application
+## 2. Get application
 
 Download or clone [Petmon Go](https://github.com/TianchenMa/elec5622) using **git clone**.
 
-### 3. Configuration
+## 3. Configuration
 
 In **elec5622/elec5622/** folder, add your own django `settings.py` file with correct **database comfiguration**.
 
-### 4. Migrate to Database
+## 4. Migrate to Database
 
 In database, create a database named `elec5622`, or the database you named in your `settings.py`.
 
