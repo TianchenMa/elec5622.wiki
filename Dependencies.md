@@ -1,5 +1,7 @@
 ## Dependency
 
+Here is the key dependencies of Petmon Go. However, dependencies may be different based on server situation.
+
 ### [Python 3.5](https://docs.python.org/3/)
 
 ### [Django 1.10](https://docs.djangoproject.com/en/1.10/)
