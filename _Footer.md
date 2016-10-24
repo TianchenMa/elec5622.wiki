@@ -1,1 +1,1 @@
-All rights reserved.
+All rights reserved by @TianchenMa.
